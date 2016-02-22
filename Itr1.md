@@ -8,4 +8,4 @@ The first iteration release allows to create a user and get important user infor
   * Course List
   * Course Information - Add this course to the course list
 
-![Itr1 Architecture](https://www.dropbox.com/s/5ew6n15f53cqevk/ArchitectureItr1.png?dl=0)
+![](https://www.dropbox.com/s/5ew6n15f53cqevk/ArchitectureItr1.png?dl=0)
