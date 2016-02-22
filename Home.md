@@ -4,7 +4,6 @@ Course Manager is an Android application that is designed to keep track of a stu
 The first iteration release allows to create a user and get important user information, there is also the functionality to add and display course information related to the user.
 
 # Releases
-Download the latest release: LINK GOES HERE
 
 If you want the full repository including tests, download the code or clone the repository:
 * https://github.com/COMP3350Group8/Course-Manager/zipball/master
