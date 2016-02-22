@@ -7,3 +7,7 @@ The first iteration release allows to create a user and get important user infor
 
 If you want the full repository including tests, download the code or clone the repository:
 * https://github.com/COMP3350Group8/Course-Manager/zipball/master
+
+# Current Architecture
+
+![](https://i.imgsafe.org/23e1faf.png)
