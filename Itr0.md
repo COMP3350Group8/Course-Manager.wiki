@@ -4,31 +4,31 @@ Before we began implementing the application we met with our client who requeste
 ## User Stories
 These user stories are to guide the development of the functionality and options provided by Course Manager.
 * Reminders - Receive push notifications and reminders to complete tasks
-* * Priority: Low 
+  * Priority: Low 
 
 * Class Attendance - Keep track of a student's attendance
-* * Priority: Low
+  * Priority: Low
 
 * Update Academic History - Add previously taken courses and associated grades
-* * Priority: Medium
+  * Priority: Medium
 
 * Grade Calculation - Calculate grades and output current final grade
-* * Priority: Medium
+  * Priority: Medium
 
 * View Schedule - View of current schedule
-* * Priority: Medium
+  * Priority: Medium
 
 * Degree Requirements - Input courses that are required for graduation and track the progress
-* * Priority: Medium
+  * Priority: Medium
 
 * Change settings - The ability to change specific settings
-* * Priority: Medium
+  * Priority: Medium
 
 * Create Profile - Ability to create / access a secure account
-* * Priority: High
+  * Priority: High
 
 * Add course information - Ability to add specific information about a course
-* * Priority: High
+  * Priority: High
 
 * Add tasks - Ability to add tasks for a specific course, such as assignments, labs, etc.
-* * Priority: High
+  * Priority: High
