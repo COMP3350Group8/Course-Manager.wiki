@@ -3,32 +3,32 @@ Before we began implementing the application we met with our client who requeste
 
 ## User Stories
 These user stories are to guide the development of the functionality and options provided by Course Manager.
-* Update Academic History- I’d like to be able to add previous graves and courses I’ve taken.
-priority medium      Cost 5 days
+* Reminders - Receive push notifications and reminders to complete tasks
+* * Priority: Low 
 
-* Grade Calculation- I’d like to be able to calculate my grades.
-priority medium    Cost  5 days
+* Class Attendance - Keep track of a student's attendance
+* * Priority: Low
 
-* View Schedule- I’d like to be able to view my current schedule.
-priority medium    Cost 7 days
+* Update Academic History - Add previously taken courses and associated grades
+* * Priority: Medium
 
-* Create Profile- I’d like to be able to create and access my own (protected) profile
-priority: high    Cost: 7 days
+* Grade Calculation - Calculate grades and output current final grade
+* * Priority: Medium
 
-* Class Attendance- I’d like to be able to keep track of my attendance.
-priority: low    Cost: 4 days
+* View Schedule - View of current schedule
+* * Priority: Medium
 
-* Add course information- I’d like to be able to add different types of course information to my courses.
-Priority high    Cost 7 days
+* Degree Requirements - Input courses that are required for graduation and track the progress
+* * Priority: Medium
 
-* Degree Requirements- I’d like to be able to input courses that are required for me to graduate to keep track of my progress.
-Priority: medium    Cost: 4 days
+* Change settings - The ability to change specific settings
+* * Priority: Medium
 
-* Add tasks- I’d like to be able to add tasks such as assignments to courses.
-priority high        Cost 7 days
+* Create Profile - Ability to create / access a secure account
+* * Priority: High
 
-* Change settings- I’d like to be able to change certain settings.
-priority medium    Cost: 7 days
+* Add course information - Ability to add specific information about a course
+* * Priority: High
 
-* Reminders- I’d like to receive push notifications to remind me to do certain tasks.
-priority low        Cost 10 days 
+* Add tasks - Ability to add tasks for a specific course, such as assignments, labs, etc.
+* * Priority: High
