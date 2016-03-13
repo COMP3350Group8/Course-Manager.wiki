@@ -1,21 +1,21 @@
 The plan for this iteration was to finish implementing the ability to store course information on the application. Additionally, we planned to implement an SQLite Database to supersede the stub database used in the first iteration, add a task list and functionality, implement user accounts for privacy, and implement the ability for users to calculate their grades and track their progress. Furthermore, we have continued unit testing the application, and are attempting to add some integration tests as well.
 
 The big user stories for this iteration are as follows:
-Create Profile – I’d like to be able to create and access my own profile
-  Priority: high
-  Cost: 5 days
-  David
-Course information – I’d like to be able to add different types of course information to my courses
-  Priority: high
-  Cost: 3 days
-  Yusuf
-Add tasks – I’d like to be able to add tasks such as assignments to courses
-  Priority: medium
-  Cost: 4 days
-  Anthony
-Grade calculation – I’d like to be able to calculate my grades
-  Priority: low
-  Cost: 2 days
+1. Create Profile – I’d like to be able to create and access my own profile
+   Priority: high
+   Cost: 5 days
+   David
+2. Course information – I’d like to be able to add different types of course information to my courses
+   Priority: high
+   Cost: 3 days
+   Yusuf
+3. Add tasks – I’d like to be able to add tasks such as assignments to courses
+   Priority: medium
+   Cost: 4 days
+   Anthony
+4. Grade calculation – I’d like to be able to calculate my grades
+   Priority: low
+   Cost: 2 days
 
 We (Ian & Graham) are also working on testing and implementing the SQLite database and doing a dependency injection on the stub database.
   Priority: high
