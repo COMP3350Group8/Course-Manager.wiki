@@ -36,6 +36,8 @@ We (Ian & Graham) are also working on testing and implementing the SQLite databa
   Priority: high
   Cost: 2 weeks
 
+Many of the major changes in the source code reflect the additions of these user stories. For example adding a task list required an additional activity and class to function. 
+
 The behavior of the system has remained largely unchanged with the exception of the ability to store data on the application that remains after shutting down the system.
 
 We didn't have quite as many issues with git this time around. 
