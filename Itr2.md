@@ -9,16 +9,27 @@ The big user stories for this iteration are as follows:
    Cost: 5 days
 
    David
+
 2. Course information – I’d like to be able to add different types of course information to my courses
+
    Priority: high
+
    Cost: 3 days
+
    Yusuf
+
 3. Add tasks – I’d like to be able to add tasks such as assignments to courses
+
    Priority: medium
+
    Cost: 4 days
+
    Anthony
+
 4. Grade calculation – I’d like to be able to calculate my grades
+
    Priority: low
+
    Cost: 2 days
 
 We (Ian & Graham) are also working on testing and implementing the SQLite database and doing a dependency injection on the stub database.
