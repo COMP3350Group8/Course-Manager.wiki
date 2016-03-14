@@ -32,8 +32,12 @@ The big user stories for this iteration are as follows:
 
    Cost: 2 days
 
+   David
+
 We (Ian & Graham) are also working on testing and implementing the SQLite database and doing a dependency injection on the stub database.
+
   Priority: high
+
   Cost: 2 weeks
 
 Many of the major changes in the source code reflect the additions of these user stories. For example adding a task list required an additional activity and class to function. Additionally the stub was made into a subclass of the SQLite database for easier testing of the system.
