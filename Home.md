@@ -10,4 +10,4 @@ If you want the full repository including tests, download the code or clone the 
 
 # Current Architecture
 
-![](https://i.imgsafe.org/23e1faf.png)
+![](http://i.imgur.com/2md6fPo.jpg)
