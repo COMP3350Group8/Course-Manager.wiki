@@ -57,3 +57,5 @@ There was a small issue where we ended up having to work in two different branch
 Another issue had to do with the database. Because we were only able to start running tests on its use in the application itself shortly before the deadline. We ran into a RunTimeException where the database was convinced a column (UserPassword) didn't exist, even though it did. After some research we decided the issue must be that the database version needs to be updated. We did not have time to implement this so we changed our code back to use the stub database.
 
 For user stories, we were able to implement Create Profile, Add Tasks and we wrote code for our SQL database. We ran out of time for Grade Calculation and Course Information.
+
+The app passes the SQLiteTest, but we were unable to implement the SQLDatabase for the app itself. It does run on the stub.
