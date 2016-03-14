@@ -8,13 +8,17 @@ The big user stories for this iteration are as follows:
     
    Predicted Cost: 5 days
 
+   Actual Cost: 7 days
+
    David
 
 2. Course information – I’d like to be able to add different types of course information to my courses
 
    Priority: high
 
-   Cost: 3 days
+   Predicted Cost: 3 days
+
+   Actual Cost: N/A
 
    Yusuf
 
@@ -22,7 +26,9 @@ The big user stories for this iteration are as follows:
 
    Priority: medium
 
-   Cost: 4 days
+   Predicted Cost: 4 days
+
+   Actual Cost: 6 days
 
    Anthony
 
@@ -30,7 +36,9 @@ The big user stories for this iteration are as follows:
 
    Priority: low
 
-   Cost: 2 days
+   Predicted Cost: 2 days
+
+   Actual Cost: N/A
 
    David
 
@@ -47,3 +55,5 @@ The behavior of the system was to remain largely unchanged with the exception of
 There was a small issue where we ended up having to work in two different branches on Sunday as we were finishing up the iteration. This led to a larger issue where much of the code was pushed to Develop before it was finished rather than a separate branch where it could have been finished. This has led to an application which doesn't work. Much of the code pushed to the repository was also pushed without any unit tests or modifying the integration tests. Also, there was a database class, forcing the package containing database code to be named Persistence rather than Database.
 
 Another issue had to do with the database. Because we were only able to start running tests on its use in the application itself shortly before the deadline. We ran into a RunTimeException where the database was convinced a column (UserPassword) didn't exist, even though it did. After some research we decided the issue must be that the database version needs to be updated. We did not have time to implement this so we changed our code back to use the stub database.
+
+For user stories, we were able to implement Create Profile, Add Tasks and we wrote code for our SQL database. We ran out of time for Grade Calculation and Course Information.
