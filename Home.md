@@ -3,6 +3,8 @@ Course Manager is an Android application that is designed to keep track of a stu
 
 The first iteration release allows to create a user and get important user information, there is also the functionality to add and display course information related to the user.
 
+The second iteration release allows users to create an account, add courses and create tasks. The application can also now store information on the device.
+
 # Releases
 
 If you want the full repository including tests, download the code or clone the repository:
@@ -11,3 +13,9 @@ If you want the full repository including tests, download the code or clone the 
 # Current Architecture
 
 ![](http://i.imgur.com/2md6fPo.jpg)
+
+# File Descriptions
+
+- The main source code files are split into 3 packages: Presentation, Business and Persistence.
+- The log.txt file shows our updates and the day that they took place.
+- The plan file shows our plan for the current iteration and the user stories that we are attempting to implement.  
