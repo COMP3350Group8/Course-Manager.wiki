@@ -45,3 +45,5 @@ Many of the major changes in the source code reflect the additions of these user
 The behavior of the system was to remain largely unchanged with the exception of the ability to store data on the application that remains after shutting down the system and the addition of more user stories.
 
 There was a small issue where we ended up having to work in two different branches on Sunday as we were finishing up the iteration. This led to a larger issue where much of the code was pushed to Develop before it was finished rather than a separate branch where it could have been finished. This has led to an application which doesn't work. Much of the code pushed to the repository was also pushed without any unit tests or modifying the integration tests. Also, there was a database class, forcing the package containing database code to be named Persistence rather than Database.
+
+Another issue had to do with the database. Because we were only able to start running tests on its use in the application itself shortly before the deadline. We ran into a RunTimeException where the database was convinced a column (UserPassword) didn't exist, even though it did.
