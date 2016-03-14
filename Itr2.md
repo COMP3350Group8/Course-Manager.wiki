@@ -6,7 +6,7 @@ The big user stories for this iteration are as follows:
 
    Priority: high
     
-   Cost: 5 days
+   Predicted Cost: 5 days
 
    David
 
