@@ -36,8 +36,8 @@ We (Ian & Graham) are also working on testing and implementing the SQLite databa
   Priority: high
   Cost: 2 weeks
 
-Many of the major changes in the source code reflect the additions of these user stories. For example adding a task list required an additional activity and class to function. 
+Many of the major changes in the source code reflect the additions of these user stories. For example adding a task list required an additional activity and class to function. Additionally the stub was made into a subclass of the SQLite database for easier testing of the system.
 
-The behavior of the system has remained largely unchanged with the exception of the ability to store data on the application that remains after shutting down the system.
+The behavior of the system has remained largely unchanged with the exception of the ability to store data on the application that remains after shutting down the system and the addition of more user stories.
 
-We didn't have quite as many issues with git this time around. 
+There was a small issue where we ended up having to work in two different branches on Sunday as we were finishing up the iteration. 
