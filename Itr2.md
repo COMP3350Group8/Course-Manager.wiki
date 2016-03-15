@@ -59,3 +59,5 @@ Another issue had to do with the database. Because we were only able to start ru
 For user stories, we were able to implement Create Profile, Add Tasks and we wrote code for our SQL database. We ran out of time for Grade Calculation and Course Information.
 
 The app passes the SQLiteTest, but we were unable to implement the SQLDatabase for the app itself. It does run on the stub.
+
+The database was made to work later in the evening
