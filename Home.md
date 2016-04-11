@@ -18,4 +18,11 @@ If you want the full repository including tests, download the code or clone the 
 
 - The main source code files are split into 3 packages: Presentation, Business and Persistence.
 - The log.txt file shows our updates and the day that they took place.
-- The plan file shows our plan for the current iteration and the user stories that we are attempting to implement.  
+- The plan file shows our plan for the current iteration and the user stories that we are attempting to implement.
+
+Created by:
+Anthony Yee - 7639375
+Graham Silver - 7634087
+David Owasi - 7701279
+Yusuf Sholaja - 7723362
+Ian Smith
