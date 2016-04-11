@@ -6,3 +6,6 @@ The Grader class will handle calculating the Grade and remaining weight for each
 * Schedule: As a student, I'd like to view my current schedule. Cost: 1 week
 
 In this iteration it is more important to thoroughly test the app UI, units, and run integration tests.
+
+Final Architecture:
+![](http://s29.postimg.org/z9n1nhe2v/architectureitr3.jpg)
