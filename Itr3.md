@@ -17,4 +17,4 @@ As a group, we finished the following user stories:
 * Refactoring
 
 Final Architecture:
-![](http://imgur.com/vVBCGHu)
+![](http://i.imgur.com/vVBCGHu.jpg)
